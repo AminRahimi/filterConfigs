@@ -1,48 +1,46 @@
 
 BUS@ضملت90@sar:max=1600
-BUS@ضبان90@sar:max=22000
-BUS@ضذوب90@sar:max=600
-BUS@ضدوايكس9@sar:max=42300
-BUS@ضجار90@sar:max=900
-BUS@ضصاد90@sar:max=910
-BUS@ضمخا90@sar:max=1260
+BUS@ضذوب90@sar:max=610
+BUS@ضدوايكس9@sar:max=52000
+BUS@ضجار90@sar:max=960
+BUS@ضصاد90@sar:max=1070
+BUS@ضمخا90@sar:max=1340
 BUS@ضپيك90@sar:max=41000
-BUS@ضدرو90@sar:max=43000
 BUS@ضستا90@sar:max=3150
 BUS@ضكاريس9@sar:max=71000
-BUS@ضموج9@sar:max=101000
+BUS@ضموج9@sar:max=111000
 BUS@ضهرم90@sar:max=84000
-BUS@ضاطلس092@sar:max=195000
+BUS@ضاطلس092@sar:max=196000
 BUS@ضدزاگرس9@sar:max=35000
-BUS@ضشنا90@sar:max=10100
+BUS@ضشنا90@sar:max=11600
 BUS@ضبساما9@sar:max=9200
-BUS@ضسپا90@sar:max=600
+BUS@ضسپا90@sar:max=630
 BUS@ضهمن90@sar:max=2200
-BUS@ضفرابورس9@sar:max=5900
+BUS@ضفرابورس9@sar:max=6400
 BUS@ضفزر9@sar:max=264000
-BUS@ضتوان9@sar:max=74000
-BUS@ضخود13@sar:max=680
+BUS@ضتوان9@sar:max=83000
+BUS@ضخود13@sar:max=710
 BUS@ضملي10@sar:max=22500
-BUS@ضتاص10@sar:max=27000
+BUS@ضتاص10@sar:max=28000
 BUS@ضراز10@sar:max=22000
-BUS@ضطعام10@sar:max=25000
-BUS@ضستا10@sar:max=2400
+BUS@ضطعام10@sar:max=34000
+BUS@ضستا10@sar:max=3300
 BUS@ضصاد10@sar:max=773
 BUS@ضدرو10@sar:max=42000
 BUS@ضبان10@sar:max=17000
 BUS@ضپيك10@sar:max=30000
 BUS@ضشنا13@sar:max=7500
 BUS@ضجار10@sar:max=520
-BUS@ضملت10@sar:max=1640
+BUS@ضملت10@sar:max=1600
 BUS@ضاطلس102@sar:max=130000
 BUS@ضذوب10@sar:max=400
 BUS@ضاطلس100@sar:max=130000
-BUS@ضمخا10@sar:max=1000
+BUS@ضمخا10@sar:max=1300
 BUS@ضفزر10@sar:max=233000
-BUS@ضهرم10@sar:max=65000
+BUS@ضهرم10@sar:max=75000
 BUS@ضسپا10@sar:max=480
 
-BUS@ضفلا10@sar:max=5000
+BUS@ضفلا10@sar:max=5200
 BUS@ضتوان10@sar:max=70000
 BUS@ضهمن10@sar:max=2200
 BUS@ضملي14@sar:max=18000
@@ -66,9 +64,7 @@ BUS@ضدوايكس11@sar:max=32000
 
 
 
-BES@ضبان90@sar:min=34000
 BES@ضپيك90@sar:min=70000
-BES@ضدرو90@sar:min=56000
 BES@ضاطلس090@sar:min=195613
 BES@ضستا90@sar:min=4777
 BES@ضكاريس9@sar:min=102500
@@ -90,7 +86,7 @@ BES@ضملي10@sar:min=36000
 BES@ضتاص10@sar:min=80000
 BES@ضراز10@sar:min=55000
 BES@ضفرابورس9@sar:min=8000
-BES@ضدوايكس9@sar:min=130000
+BES@ضدوايكس9@sar:min=75000
 BES@ضطعام10@sar:min=44000
 BES@ضستا10@sar:min=5000
 BES@ضصاد10@sar:min=1500
@@ -111,6 +107,7 @@ BES@ضهرم10@sar:min=120000
 BES@ضسپا10@sar:min=850
 BES@ضتوان10@sar:min=180000
 BES@ضهمن10@sar:min=6000
+BES@ضفلا10@sar:min=9980
 BES@ضملي14@sar:min=50000
 BES@ضتاص11@sar:min=82000
 BES@ضخود11@sar:min=1300
@@ -118,7 +115,7 @@ BES@ضراز11@sar:min=100000
 BES@ضامتياز10@sar:min=50000
 BES@ضدوايكس10@sar:min=100000
 BES@ضدوايكس11@sar:min=100000
-BES@ضفلا10@sar:min=9980
+
 
 
 
