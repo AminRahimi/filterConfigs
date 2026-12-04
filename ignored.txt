@@ -49,6 +49,7 @@ BUS@ضراز11@sar:max=17000
 BUS@ضامتياز10@sar:max=23000
 BUS@ضدوايكس10@sar:max=32000
 BUS@ضدوايكس11@sar:max=32000
+BUS@ضسامان11@sar:max=10000
 
 
 
@@ -111,6 +112,7 @@ BES@ضراز11@sar:min=100000
 BES@ضامتياز10@sar:min=50000
 BES@ضدوايكس10@sar:min=100000
 BES@ضدوايكس11@sar:min=100000
+BES@ضسامان11@sar:min=25000
 
 
 
