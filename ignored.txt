@@ -66,7 +66,7 @@ BUS@ضبان11@sar:max=21000
 
 
 
-
+BES@ضدوايكس9@sar:min=70000
 BES@ضاطلس090@sar:min=195613
 BES@ضكاريس9@sar:min=102500
 BES@ضموج9@sar:min=190000
@@ -87,7 +87,6 @@ BES@ضملي10@sar:min=36000
 BES@ضتاص10@sar:min=80000
 BES@ضراز10@sar:min=55000
 BES@ضفرابورس9@sar:min=8000
-BES@ضدوايكس9@sar:min=75000
 BES@ضطعام10@sar:min=44000
 BES@ضستا10@sar:min=5000
 BES@ضصاد10@sar:min=1500
