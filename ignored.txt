@@ -1,10 +1,10 @@
 
 BUS@ضملت90@sar:max=1600
-BUS@ضذوب90@sar:max=610
+BUS@ضذوب90@sar:max=620
 BUS@ضدوايكس9@sar:max=52000
 BUS@ضجار90@sar:max=960
 BUS@ضصاد90@sar:max=1070
-BUS@ضمخا90@sar:max=1340
+BUS@ضمخا90@sar:max=1350
 BUS@ضكاريس9@sar:max=71000
 BUS@ضموج9@sar:max=111000
 BUS@ضهرم90@sar:max=84000
@@ -50,6 +50,10 @@ BUS@ضامتياز10@sar:max=23000
 BUS@ضدوايكس10@sar:max=32000
 BUS@ضدوايكس11@sar:max=32000
 BUS@ضسامان11@sar:max=10000
+BUS@ضستا11@sar:max=2600
+BUS@ضدرو11@sar:max=35000
+BUS@ضصاد11@sar:max=933
+BUS@ضبان11@sar:max=21000
 
 
 
@@ -113,6 +117,10 @@ BES@ضامتياز10@sar:min=50000
 BES@ضدوايكس10@sar:min=100000
 BES@ضدوايكس11@sar:min=100000
 BES@ضسامان11@sar:min=25000
+BES@ضستا11@sar:min=8000
+BES@ضدرو11@sar:min=92000
+BES@ضصاد11@sar:min=2300
+BES@ضبان11@sar:min=45000
 
 
 
