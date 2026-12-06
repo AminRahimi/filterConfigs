@@ -1,5 +1,5 @@
 
-BUS@ضملت90@sar:max=1600
+BUS@ضملت90@sar:max=1540
 BUS@ضذوب90@sar:max=620
 BUS@ضدوايكس9@sar:max=58000
 BUS@ضجار90@sar:max=960
@@ -10,7 +10,7 @@ BUS@ضموج9@sar:max=111000
 BUS@ضهرم90@sar:max=84000
 BUS@ضاطلس092@sar:max=196000
 BUS@ضدزاگرس9@sar:max=35000
-BUS@ضشنا90@sar:max=11600
+BUS@ضشنا90@sar:max=13200
 BUS@ضبساما9@sar:max=9200
 BUS@ضسپا90@sar:max=630
 BUS@ضهمن90@sar:max=2200
@@ -27,9 +27,9 @@ BUS@ضصاد10@sar:max=773
 BUS@ضدرو10@sar:max=42000
 BUS@ضبان10@sar:max=25000
 BUS@ضپيك10@sar:max=38000
-BUS@ضشنا13@sar:max=7500
+BUS@ضشنا13@sar:max=12000
 BUS@ضجار10@sar:max=520
-BUS@ضملت10@sar:max=1600
+BUS@ضملت10@sar:max=1550
 BUS@ضاطلس102@sar:max=130000
 BUS@ضذوب10@sar:max=400
 BUS@ضاطلس100@sar:max=130000
@@ -238,16 +238,16 @@ BEPS_COLLAR@طستا9057-طستا9058-ضستا9057@p:0.05
 LongGUTS_STRANGLE@ضستا9057-طستا9058@p:0.05
 
 
+BOX@ضملت9042-ضملت9044-طملت9042-طملت9044@p:0.07
+
+BEPS_COLLAR@طملت9@p:0.08
 
 
 
+BUCS_COLLAR@ضملت9042-ضملت9044-طملت9044@p:0.08
 
 
-
-
-
-
-
+BOX@ضملت9042-ضملت9044-طملت9042-طملت9044@p:0.08
 
 
 
