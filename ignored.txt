@@ -1,5 +1,5 @@
 
-BUS@ضملت90@sar:max=1540
+BUS@ضملت90@sar:max=1550
 BUS@ضذوب90@sar:max=620
 BUS@ضدوايكس9@sar:max=58000
 BUS@ضجار90@sar:max=960
@@ -29,7 +29,7 @@ BUS@ضبان10@sar:max=25000
 BUS@ضپيك10@sar:max=38000
 BUS@ضشنا13@sar:max=12000
 BUS@ضجار10@sar:max=520
-BUS@ضملت10@sar:max=1550
+BUS@ضملت10@sar:max=1580
 BUS@ضاطلس102@sar:max=130000
 BUS@ضذوب10@sar:max=400
 BUS@ضاطلس100@sar:max=130000
