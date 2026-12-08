@@ -1,6 +1,6 @@
 
 BUS@ضملت90@sar:max=1670
-BUS@ضذوب90@sar:max=670
+BUS@ضذوب90@sar:max=675
 BUS@ضجار90@sar:max=970
 BUS@ضصاد90@sar:max=1140
 BUS@ضمخا90@sar:max=1500
@@ -69,9 +69,9 @@ BUS@ضاتكاسا11@sar:max=4000
 
 
 BES@ضملت90@sar:min=1880
-BES@ضصاد90@sar:min=1400
-BES@ضمخا90@sar:min=1778
-BES@ضذوب90@sar:min=780
+BES@ضصاد90@sar:min=1290
+BES@ضمخا90@sar:min=1748
+BES@ضذوب90@sar:min=760
 BES@ضجار90@sar:min=1130
 BES@ضكاريس9@sar:min=132500
 BES@ضموج9@sar:min=190000
