@@ -1,7 +1,7 @@
 
 BUS@ضكاريس9@sar:max=97000
 BUS@ضموج9@sar:max=111000
-BUS@ضهرم90@sar:max=90000
+BUS@ضهرم90@sar:max=94000
 BUS@ضاطلس092@sar:max=197000
 BUS@ضدزاگرس9@sar:max=41000
 BUS@ضشنا90@sar:max=13600
@@ -52,6 +52,7 @@ BUS@ضفلا14@sar:max=4400
 BUS@ضاتكاسا11@sar:max=4000
 BUS@ضفرابورس10@sar:max=6000
 BUS@ضبساما10@sar:max=11200
+BUS@ضدزاگرس10@sar:max=35000
 
 
 
@@ -121,6 +122,7 @@ BES@ضفلا14@sar:min=20000
 BES@ضاتكاسا11@sar:min=33000
 BES@ضفرابورس10@sar:min=13000
 BES@ضبساما10@sar:min=16000
+BES@ضدزاگرس10@sar:min=75000
 
 
 
