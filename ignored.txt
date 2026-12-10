@@ -1,10 +1,5 @@
 
-BUS@ضملت90@sar:max=1670
-BUS@ضذوب90@sar:max=675
-BUS@ضجار90@sar:max=970
-BUS@ضصاد90@sar:max=1140
-BUS@ضمخا90@sar:max=1500
-BUS@ضكاريس9@sar:max=71000
+BUS@ضكاريس9@sar:max=97000
 BUS@ضموج9@sar:max=111000
 BUS@ضهرم90@sar:max=90000
 BUS@ضاطلس092@sar:max=197000
@@ -55,6 +50,8 @@ BUS@ضصاد11@sar:max=933
 BUS@ضبان11@sar:max=21000
 BUS@ضفلا14@sar:max=4400
 BUS@ضاتكاسا11@sar:max=4000
+BUS@ضفرابورس10@sar:max=6000
+BUS@ضبساما10@sar:max=11200
 
 
 
@@ -68,12 +65,7 @@ BUS@ضاتكاسا11@sar:max=4000
 
 
 
-BES@ضملت90@sar:min=1880
-BES@ضصاد90@sar:min=1290
-BES@ضمخا90@sar:min=1748
-BES@ضذوب90@sar:min=760
-BES@ضجار90@sar:min=1130
-BES@ضكاريس9@sar:min=132500
+BES@ضكاريس9@sar:min=124000
 BES@ضموج9@sar:min=190000
 
 BES@ضهرم90@sar:min=160000
@@ -127,7 +119,8 @@ BES@ضصاد11@sar:min=2300
 BES@ضبان11@sar:min=45000
 BES@ضفلا14@sar:min=20000
 BES@ضاتكاسا11@sar:min=33000
-
+BES@ضفرابورس10@sar:min=13000
+BES@ضبساما10@sar:min=16000
 
 
 
@@ -264,9 +257,21 @@ LongGUTS_STRANGLE@ضملت9042-طملت9045@p:0.08
 LongGUTS_STRANGLE@ضملت9041-طملت9045@p:0.08
 
 
+LongGUTS_STRANGLE@ضملت9042-طملت9044@p:0.14
 
 
 
+
+LongGUTS_STRANGLE@ضملت9043-طملت9044@p:0.35
+
+CALL_BUTTERFLY@ضذوب90
+
+CALL_BUTT_CONDOR@ضذوب90
+
+CALL_BUTTERFLY@ضمخا90
+
+
+CALL_BUTTERFLY@ضجار9012-ضجار9013-ضجار9013-ضجار9014
 
 
 
