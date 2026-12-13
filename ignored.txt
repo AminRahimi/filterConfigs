@@ -32,7 +32,7 @@ BUS@ضفزر10@sar:max=220000
 BUS@ضهرم10@sar:max=102000
 BUS@ضسپا10@sar:max=650
 
-BUS@ضفلا10@sar:max=5200
+BUS@ضفلا10@sar:max=5300
 BUS@ضتوان10@sar:max=70000
 BUS@ضهمن10@sar:max=2200
 BUS@ضملي14@sar:max=18000
