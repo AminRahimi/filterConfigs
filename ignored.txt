@@ -11,7 +11,7 @@ BUS@ضهمن90@sar:max=2200
 BUS@ضفرابورس9@sar:max=6400
 BUS@ضفزر9@sar:max=240000
 BUS@ضتوان9@sar:max=95000
-BUS@ضخود13@sar:max=850
+BUS@ضخود13@sar:max=900
 BUS@ضملي10@sar:max=24000
 BUS@ضتاص10@sar:max=34700
 BUS@ضراز10@sar:max=22000
@@ -19,7 +19,7 @@ BUS@ضطعام10@sar:max=34000
 BUS@ضستا10@sar:max=3500
 BUS@ضصاد10@sar:max=1070
 BUS@ضدرو10@sar:max=42000
-BUS@ضبان10@sar:max=26500
+BUS@ضبان10@sar:max=24500
 BUS@ضپيك10@sar:max=45000
 BUS@ضشنا13@sar:max=14300
 BUS@ضجار10@sar:max=1000
@@ -27,7 +27,7 @@ BUS@ضملت10@sar:max=1630
 BUS@ضاطلس100@sar:max=197000
 BUS@ضاطلس102@sar:max=193000
 BUS@ضذوب10@sar:max=660
-BUS@ضمخا10@sar:max=1500
+BUS@ضمخا10@sar:max=1560
 BUS@ضفزر10@sar:max=240000
 BUS@ضهرم10@sar:max=103000
 BUS@ضسپا10@sar:max=730
@@ -47,7 +47,7 @@ BUS@ضسامان11@sar:max=10000
 BUS@ضستا11@sar:max=2800
 BUS@ضدرو11@sar:max=35000
 BUS@ضصاد11@sar:max=1000
-BUS@ضبان11@sar:max=23000
+BUS@ضبان11@sar:max=22000
 BUS@ضفلا14@sar:max=4400
 BUS@ضاتكاسا11@sar:max=4000
 BUS@ضفرابورس10@sar:max=6000
@@ -178,6 +178,25 @@ IRON_BUTT_CONDOR_BUCS@p:0.03
 
 
 BOX@ضفزر1016-ضفزر1018-طفزر1016-طفزر1018@p:0.07
+
+
+BUCS_COLLAR@ضهرم9027-ضهرم9035-طهرم9035@p:0.04
+
+
+
+
+BUCS_COLLAR@ضخود1321-ضخود1325-طخود1325@p:0.07
+
+
+
+
+
+
+
+
+
+
+
 
 
 
