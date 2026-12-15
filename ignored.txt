@@ -76,11 +76,11 @@ BUS@ضاطلس111@sar:max=193000
 
 
 BES@ضموج9@sar:min=190000
-BES@ضهرم90@sar:min=160000
-BES@ضشنا90@sar:min=30000
+BES@ضهرم90@sar:min=132447
+BES@ضشنا90@sar:min=16446
 BES@ضبساما9@sar:min=15000
-BES@ضسپا90@sar:min=1150
-BES@ضهمن90@sar:min=4600
+BES@ضسپا90@sar:min=921
+BES@ضهمن90@sar:min=3985
 
 BES@ضخود13@sar:min=1400
 BES@ضملي10@sar:min=39000
