@@ -1,6 +1,6 @@
 
 BUS@ضموج9@sar:max=169216
-BUS@ضبساما9@sar:max=13572
+BUS@ضبساما9@sar:max=13502
 BUS@ضفرابورس9@sar:max=9139  
 BUS@ضفزر9@sar:max=300020
 BUS@ضتوان9@sar:max=134380
