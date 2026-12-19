@@ -6,7 +6,7 @@ BUS@ضفزر9@sar:max=240000
 BUS@ضتوان9@sar:max=95000
 BUS@ضخود13@sar:max=900
 BUS@ضملي10@sar:max=24000
-BUS@ضتاص10@sar:max=34700
+BUS@ضتاص10@sar:max=35000
 BUS@ضراز10@sar:max=22000
 BUS@ضطعام10@sar:max=34000
 BUS@ضستا10@sar:max=3500
@@ -59,6 +59,7 @@ BUS@ضاطلس110@sar:max=193000
 BUS@ضكاريس11@sar:max=80000
 BUS@ضفزر11@sar:max=220000
 BUS@ضاطلس111@sar:max=193000
+BUS@ضهرم11@sar:max=84000
 
 
 
@@ -128,6 +129,7 @@ BES@ضاطلس110@sar:min=400000
 BES@ضكاريس11@sar:min=200000
 BES@ضفزر11@sar:min=800000
 BES@ضاطلس111@sar:min=400000
+BES@ضهرم11@sar:min=320000
 
 
 
