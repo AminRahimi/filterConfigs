@@ -14,14 +14,14 @@ BUS@ضصاد10@sar:max=1070
 BUS@ضدرو10@sar:max=42000
 BUS@ضبان10@sar:max=24500
 BUS@ضپيك10@sar:max=45000
-BUS@ضشنا13@sar:max=14000
+BUS@ضشنا13@sar:max=14400
 BUS@ضجار10@sar:max=1000
 BUS@ضملت10@sar:max=1670
 BUS@ضاطلس100@sar:max=197000
 BUS@ضاطلس102@sar:max=193000
-BUS@ضذوب10@sar:max=660
+BUS@ضذوب10@sar:max=716
 BUS@ضمخا10@sar:max=1650
-BUS@ضفزر10@sar:max=240000
+BUS@ضفزر10@sar:max=270000
 BUS@ضهرم10@sar:max=94000
 BUS@ضسپا10@sar:max=730
 
