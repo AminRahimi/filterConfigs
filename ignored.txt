@@ -21,9 +21,9 @@ BUS@ضاطلس100@sar:max=197000
 BUS@ضاطلس102@sar:max=193000
 BUS@ضذوب10@sar:max=730
 BUS@ضمخا10@sar:max=1650
-BUS@ضفزر10@sar:max=270000
+BUS@ضفزر10@sar:max=250000
 BUS@ضهرم10@sar:max=108000
-BUS@ضسپا10@sar:max=730
+BUS@ضسپا10@sar:max=800
 
 BUS@ضفلا10@sar:max=5300
 BUS@ضتوان10@sar:max=70000
