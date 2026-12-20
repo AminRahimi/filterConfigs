@@ -4,8 +4,8 @@ BUS@ضبساما9@sar:max=13502
 BUS@ضفرابورس9@sar:max=9139  
 BUS@ضفزر9@sar:max=300020
 BUS@ضتوان9@sar:max=134380
-BUS@ضخود13@sar:max=900
-BUS@ضملي10@sar:max=28000
+BUS@ضخود13@sar:max=960
+BUS@ضملي10@sar:max=21000
 BUS@ضتاص10@sar:max=35000
 BUS@ضراز10@sar:max=22000
 BUS@ضطعام10@sar:max=34000
@@ -16,22 +16,22 @@ BUS@ضبان10@sar:max=24500
 BUS@ضپيك10@sar:max=45000
 BUS@ضشنا13@sar:max=14400
 BUS@ضجار10@sar:max=1000
-BUS@ضملت10@sar:max=1670
+BUS@ضملت10@sar:max=1720
 BUS@ضاطلس100@sar:max=197000
 BUS@ضاطلس102@sar:max=193000
-BUS@ضذوب10@sar:max=716
+BUS@ضذوب10@sar:max=730
 BUS@ضمخا10@sar:max=1650
 BUS@ضفزر10@sar:max=270000
-BUS@ضهرم10@sar:max=94000
+BUS@ضهرم10@sar:max=108000
 BUS@ضسپا10@sar:max=730
 
 BUS@ضفلا10@sar:max=5300
 BUS@ضتوان10@sar:max=70000
 BUS@ضهمن10@sar:max=2200
-BUS@ضملي14@sar:max=26000
+BUS@ضملي14@sar:max=20000
 BUS@ضتاص11@sar:max=30000
 
-BUS@ضخود11@sar:max=620
+BUS@ضخود11@sar:max=910
 BUS@ضراز11@sar:max=17000
 BUS@ضامتياز10@sar:max=23000
 BUS@ضدوايكس10@sar:max=47000
@@ -189,9 +189,7 @@ BUCS_COLLAR@ضهرم9034-ضهرم9035-طهرم9035@p:0.07
 
 LongGUTS_STRANGLE@ضسپا9028-طسپا9029@p:0.15
 
-
-
-
+BUCS_COLLAR@ضفزر909-ضفزر913-طفزر913@p:0.07
 
 
 
