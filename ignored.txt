@@ -22,7 +22,7 @@ BUS@ضاطلس102@sar:max=193000
 BUS@ضذوب10@sar:max=730
 BUS@ضمخا10@sar:max=1650
 BUS@ضفزر10@sar:max=250000
-BUS@ضهرم10@sar:max=108000
+BUS@ضهرم10@sar:max=109000
 BUS@ضسپا10@sar:max=800
 
 BUS@ضفلا10@sar:max=5300
