@@ -1,9 +1,4 @@
 
-BUS@ضموج9@sar:max=169216
-BUS@ضبساما9@sar:max=13502
-BUS@ضفرابورس9@sar:max=9139  
-BUS@ضفزر9@sar:max=300020
-BUS@ضتوان9@sar:max=134380
 BUS@ضخود13@sar:max=960
 BUS@ضملي10@sar:max=21000
 BUS@ضتاص10@sar:max=35000
@@ -14,7 +9,7 @@ BUS@ضصاد10@sar:max=1200
 BUS@ضدرو10@sar:max=42000
 BUS@ضبان10@sar:max=24500
 BUS@ضپيك10@sar:max=45000
-BUS@ضشنا13@sar:max=14400
+BUS@ضشنا13@sar:max=13600
 BUS@ضجار10@sar:max=1000
 BUS@ضملت10@sar:max=1720
 BUS@ضاطلس100@sar:max=197000
@@ -46,7 +41,7 @@ BUS@ضاتكاسا11@sar:max=4000
 BUS@ضفرابورس10@sar:max=6000
 BUS@ضبساما10@sar:max=11600
 BUS@ضدزاگرس10@sar:max=35000
-
+BUS@ضموج10@sar:max=126000
 BUS@ضجار11@sar:max=814
 BUS@ضذوب11@sar:max=550
 BUS@ضشنا11@sar:max=12000
@@ -71,15 +66,9 @@ BUS@ضفرابورس11@sar:max=2700
 
 
 
+
 -------------------------------
 
-
-
-BES@ضموج9@sar:min=190820
-BES@ضبساما9@sar:min=14410
-BES@ضفرابورس9@sar:min=9703
-BES@ضفزر9@sar:min=318580
-BES@ضتوان9@sar:min=151538
 BES@ضخود13@sar:min=1400
 BES@ضملي10@sar:min=39000
 BES@ضتاص10@sar:min=80000
@@ -120,6 +109,7 @@ BES@ضاتكاسا11@sar:min=33000
 BES@ضفرابورس10@sar:min=13000
 BES@ضبساما10@sar:min=16000
 BES@ضدزاگرس10@sar:min=75000
+BES@ضموج10@sar:min=350000
 BES@ضجار11@sar:min=2000
 BES@ضذوب11@sar:min=1200
 BES@ضشنا11@sar:min=40000
@@ -136,6 +126,7 @@ BES@ضهرم11@sar:min=320000
 BES@ضسپا11@sar:min=2000
 BES@ضهمن11@sar:min=7000
 BES@ضفرابورس11@sar:min=96000
+
 
 
 
@@ -169,27 +160,11 @@ IRON_BUTT_CONDOR_BUCS@p:0.03
 BOX@ضفزر1016-ضفزر1018-طفزر1016-طفزر1018@p:0.07
 
 
-BUCS_COLLAR@ضهرم9027-ضهرم9035-طهرم9035@p:0.04
-
-
 
 
 BUCS_COLLAR@ضخود1321-ضخود1325-طخود1325@p:0.07
 
 
-
-BOX@ضهرم9034-ضهرم9035-طهرم9034-طهرم9035
-
-
-
-BUCS_COLLAR@ضهرم9034-ضهرم9035-طهرم9035@p:0.07
-
-
-
-
-LongGUTS_STRANGLE@ضسپا9028-طسپا9029@p:0.15
-
-BUCS_COLLAR@ضفزر909-ضفزر913-طفزر913@p:0.07
 
 
 
