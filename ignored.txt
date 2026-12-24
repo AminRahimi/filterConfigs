@@ -58,6 +58,7 @@ BUS@ضهرم11@sar:max=84000
 BUS@ضسپا11@sar:max=577
 BUS@ضهمن11@sar:max=2600
 BUS@ضفرابورس11@sar:max=2700
+BUS@ضموج11@sar:max=108000
 
 
 
@@ -126,6 +127,7 @@ BES@ضهرم11@sar:min=320000
 BES@ضسپا11@sar:min=2000
 BES@ضهمن11@sar:min=7000
 BES@ضفرابورس11@sar:min=96000
+BES@ضموج11@sar:min=360000
 
 
 
