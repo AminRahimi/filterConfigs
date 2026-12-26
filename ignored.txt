@@ -1,6 +1,6 @@
 
 BUS@ضخود13@sar:max=960
-BUS@ضملي10@sar:max=21000
+BUS@ضملي10@sar:max=28700
 BUS@ضتاص10@sar:max=35000
 BUS@ضراز10@sar:max=22000
 BUS@ضطعام10@sar:max=34000
@@ -23,7 +23,7 @@ BUS@ضسپا10@sar:max=800
 BUS@ضفلا10@sar:max=5300
 BUS@ضتوان10@sar:max=70000
 BUS@ضهمن10@sar:max=2200
-BUS@ضملي14@sar:max=20000
+BUS@ضملي14@sar:max=27000
 BUS@ضتاص11@sar:max=30000
 
 BUS@ضخود11@sar:max=910
@@ -59,6 +59,10 @@ BUS@ضسپا11@sar:max=577
 BUS@ضهمن11@sar:max=2600
 BUS@ضفرابورس11@sar:max=2700
 BUS@ضموج11@sar:max=108000
+BUS@ضملي12@sar:max=16000
+BUS@ضخود12@sar:max=700
+BUS@ضتاص12@sar:max=25000
+BUS@ضفلا12@sar:max=4000
 
 
 
@@ -128,6 +132,10 @@ BES@ضسپا11@sar:min=2000
 BES@ضهمن11@sar:min=7000
 BES@ضفرابورس11@sar:min=96000
 BES@ضموج11@sar:min=360000
+BES@ضملي12@sar:min=70000
+BES@ضخود12@sar:min=3000
+BES@ضتاص12@sar:min=91000
+BES@ضفلا12@sar:min=13000
 
 
 
@@ -171,7 +179,7 @@ BUCS_COLLAR@ضخود1321-ضخود1325-طخود1325@p:0.07
 
 
 
-
+BOX@ضستا1066-ضستا1069-طستا1066-طستا1069@p:0.07
 
 
 
