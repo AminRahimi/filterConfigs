@@ -63,6 +63,8 @@ BUS@ضملي12@sar:max=16000
 BUS@ضخود12@sar:max=700
 BUS@ضتاص12@sar:max=25000
 BUS@ضفلا12@sar:max=4000
+BUS@ضراز12@sar:max=34000
+
 
 
 
@@ -136,6 +138,7 @@ BES@ضملي12@sar:min=70000
 BES@ضخود12@sar:min=3000
 BES@ضتاص12@sar:min=91000
 BES@ضفلا12@sar:min=13000
+BES@ضراز12@sar:min=102000
 
 
 
