@@ -18,7 +18,7 @@ BUS@ضذوب10@sar:max=740
 BUS@ضمخا10@sar:max=1650
 BUS@ضفزر10@sar:max=250000
 BUS@ضهرم10@sar:max=95000
-BUS@ضسپا10@sar:max=780
+BUS@ضسپا10@sar:max=790
 
 BUS@ضفلا10@sar:max=4900
 BUS@ضتوان10@sar:max=70000
