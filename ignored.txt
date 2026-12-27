@@ -1,6 +1,6 @@
 
 BUS@ضخود13@sar:max=920
-BUS@ضملي10@sar:max=28700
+BUS@ضملي10@sar:max=28000
 BUS@ضتاص10@sar:max=35000
 BUS@ضراز10@sar:max=22000
 BUS@ضطعام10@sar:max=34000
