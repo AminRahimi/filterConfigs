@@ -11,14 +11,14 @@ BUS@ضبان10@sar:max=30000
 BUS@ضپيك10@sar:max=57000
 BUS@ضشنا13@sar:max=14600
 BUS@ضجار10@sar:max=1100
-BUS@ضملت10@sar:max=1900
+BUS@ضملت10@sar:max=1720
 BUS@ضاطلس100@sar:max=197000
 BUS@ضاطلس102@sar:max=193000
 BUS@ضذوب10@sar:max=740
 BUS@ضمخا10@sar:max=1900
 BUS@ضفزر10@sar:max=315000
 BUS@ضهرم10@sar:max=115000
-BUS@ضسپا10@sar:max=810
+BUS@ضسپا10@sar:max=800
 
 BUS@ضفلا10@sar:max=5555
 BUS@ضتوان10@sar:max=70000
@@ -94,7 +94,7 @@ BES@ضذوب10@sar:min=1500
 BES@ضاطلس100@sar:min=374000
 BES@ضمخا10@sar:min=3500
 BES@ضفزر10@sar:min=555000
-BES@ضهرم10@sar:min=170000
+BES@ضهرم10@sar:min=230000
 BES@ضسپا10@sar:min=1220
 BES@ضتوان10@sar:min=180000
 BES@ضهمن10@sar:min=6000
@@ -204,15 +204,12 @@ BUCS_COLLAR@ضخود1325-ضخود1326-طخود1326@p:0.15
 
 BOX@ضخود1325-ضخود1326-طخود1325-طخود1326@p:0.15
 
-
+BOX@ضملت1024-ضملت1027-طملت1024-طملت1027@p:0.08
 
 
 
 
 CALL_BUTTERFLY@ضتاص10
-
-
-
 
 
 
