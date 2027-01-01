@@ -1,5 +1,5 @@
 
-BUS@ضطعام10@sar:max=34000
+BUS@ضطعام10@sar:max=42000
 BUS@ضستا10@sar:max=4600
 BUS@ضصاد10@sar:max=1120
 BUS@ضدرو10@sar:max=57000
