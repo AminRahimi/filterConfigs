@@ -1,12 +1,12 @@
 
 BUS@ضطعام10@sar:max=34000
 BUS@ضستا10@sar:max=4600
-BUS@ضصاد10@sar:max=1200
+BUS@ضصاد10@sar:max=1120
 BUS@ضدرو10@sar:max=57000
 BUS@ضبان10@sar:max=30000
 BUS@ضپيك10@sar:max=57000
 BUS@ضشنا13@sar:max=15400
-BUS@ضجار10@sar:max=1100
+BUS@ضجار10@sar:max=1050
 BUS@ضملت10@sar:max=1600
 BUS@ضاطلس100@sar:max=197000
 BUS@ضاطلس102@sar:max=193000
