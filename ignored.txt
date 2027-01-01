@@ -5,21 +5,21 @@ BUS@ضصاد10@sar:max=1120
 BUS@ضدرو10@sar:max=57000
 BUS@ضبان10@sar:max=30000
 BUS@ضپيك10@sar:max=57000
-BUS@ضشنا13@sar:max=15400
+BUS@ضشنا13@sar:max=15600
 BUS@ضجار10@sar:max=1050
 BUS@ضملت10@sar:max=1600
 BUS@ضاطلس100@sar:max=197000
 BUS@ضاطلس102@sar:max=193000
 BUS@ضذوب10@sar:max=720
 BUS@ضمخا10@sar:max=1630
-BUS@ضفزر10@sar:max=320000
+BUS@ضفزر10@sar:max=312000
 BUS@ضهرم10@sar:max=115000
-BUS@ضسپا10@sar:max=760
+BUS@ضسپا10@sar:max=790
 
-BUS@ضفلا10@sar:max=5555
+BUS@ضفلا10@sar:max=5455
 BUS@ضتوان10@sar:max=70000
 BUS@ضهمن10@sar:max=3800
-BUS@ضملي14@sar:max=28000
+BUS@ضملي14@sar:max=28500
 BUS@ضتاص11@sar:max=39000
 
 BUS@ضخود11@sar:max=850
